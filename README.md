@@ -4,6 +4,7 @@ A [Model Context Protocol](https://modelcontextprotocol.io/) server that provide
 
 **New in v0.2.0**: Full M/M/c support with comparison tools!
 
+[![smithery badge](https://smithery.ai/badge/@kiyoung8/simulation_by_simpy_mcp)](https://smithery.ai/server/@kiyoung8/simulation_by_simpy_mcp)
 [![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![MCP](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://modelcontextprotocol.io/)
