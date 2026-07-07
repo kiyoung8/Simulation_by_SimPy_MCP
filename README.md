@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/kiyoung8-simulation-by-simpy-mcp-badge.png)](https://mseep.ai/app/kiyoung8-simulation-by-simpy-mcp)
+
 # MCP Server for M/M/1 and M/M/c Queue Simulation
 
 A [Model Context Protocol](https://modelcontextprotocol.io/) server that provides comprehensive resources, tools, and prompts for M/M/1 and M/M/c queuing system simulation and analysis.
